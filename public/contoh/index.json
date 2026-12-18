@@ -1,0 +1,204 @@
+{
+    "items": [
+        {
+            "file": "mengenal-huruf-vokal.pluto",
+            "title": "Mengenal Huruf Vokal",
+            "subject": "Bahasa Indonesia",
+            "grade": 1,
+            "author": "Yohanes Pratama, S.Pd.",
+            "school": "SD Negeri Harapan Bangsa",
+            "topic": "Huruf vokal a, i, u, e, o",
+            "media_id": "plm-7ba1c02b-d9b2-4435-a1c8-4761f1cc8d15"
+        },
+        {
+            "file": "penjumlahan-sampai-20.pluto",
+            "title": "Penjumlahan sampai 20",
+            "subject": "Matematika",
+            "grade": 1,
+            "author": "Ayu Lestari, S.Pd.",
+            "school": "SD Muhammadiyah Cendekia",
+            "topic": "Penjumlahan bilangan cacah sampai 20",
+            "media_id": "plm-848377c6-b7a3-405a-a28b-357223b68e54"
+        },
+        {
+            "file": "gerak-dasar-lokomotor.pluto",
+            "title": "Gerak Dasar Lokomotor",
+            "subject": "PJOK",
+            "grade": 1,
+            "author": "Irwan Saputra, S.Pd.",
+            "school": "SD Negeri Tunas Nusantara",
+            "topic": "Berjalan, berlari, melompat, dan meloncat",
+            "media_id": "plm-49d71ad9-f3b4-4596-a3e9-886d7215c03c"
+        },
+        {
+            "file": "colors-and-shapes.pluto",
+            "title": "Colors and Shapes",
+            "subject": "Bahasa Inggris",
+            "grade": 2,
+            "author": "Nur Aini, S.Pd.",
+            "school": "SD Negeri Harapan Bangsa",
+            "topic": "Mengenal nama warna dan bangun datar dalam bahasa Inggris",
+            "media_id": "plm-bd1a5fd5-3ee7-420d-a3c7-f45a5df67ae3"
+        },
+        {
+            "file": "aturan-di-rumah-dan-sekolah.pluto",
+            "title": "Aturan di Rumah dan Sekolah",
+            "subject": "Pendidikan Pancasila",
+            "grade": 2,
+            "author": "Rudi Hartono, S.Pd.",
+            "school": "SD Muhammadiyah Cendekia",
+            "topic": "Mematuhi aturan di rumah dan di sekolah",
+            "media_id": "plm-21a7c054-4c7e-4ab9-a201-28bd4b3da739"
+        },
+        {
+            "file": "warna-primer-dan-sekunder.pluto",
+            "title": "Warna Primer dan Sekunder",
+            "subject": "Seni Budaya",
+            "grade": 2,
+            "author": "Sri Wahyuni, S.Pd.",
+            "school": "SD Negeri Tunas Nusantara",
+            "topic": "Mencampur warna primer menjadi warna sekunder",
+            "media_id": "plm-27cff3c4-dfce-4f85-ad67-8c0bf8ca5556"
+        },
+        {
+            "file": "kata-benda-kata-kerja-dan-kata-sifat.pluto",
+            "title": "Kata Benda, Kata Kerja, dan Kata Sifat",
+            "subject": "Bahasa Indonesia",
+            "grade": 3,
+            "author": "Putri Ayuningsih, S.Pd.",
+            "school": "SD Negeri Tunas Nusantara",
+            "topic": "Mengenal kata benda, kata kerja, dan kata sifat",
+            "media_id": "plm-5ac39073-472a-43bc-aab9-ad8776d247d1"
+        },
+        {
+            "file": "bagian-tubuh-tumbuhan.pluto",
+            "title": "Bagian Tubuh Tumbuhan",
+            "subject": "IPAS",
+            "grade": 3,
+            "author": "Galih Wicaksono, S.Pd.",
+            "school": "SD Muhammadiyah Cendekia",
+            "topic": "Bagian tubuh tumbuhan dan fungsinya",
+            "media_id": "plm-8d97a49f-08f3-4cad-a7a7-544f508fe682"
+        },
+        {
+            "file": "perkalian-sebagai-penjumlahan-berulang.pluto",
+            "title": "Perkalian sebagai Penjumlahan Berulang",
+            "subject": "Matematika",
+            "grade": 3,
+            "author": "Bambang Sutrisno, S.Pd.",
+            "school": "SD Negeri Harapan Bangsa",
+            "topic": "Konsep perkalian bilangan sampai 100",
+            "media_id": "plm-0e4b94a3-6a66-462f-a527-2309804a8c0b"
+        },
+        {
+            "file": "gaya-di-sekitar-kita.pluto",
+            "title": "Gaya di Sekitar Kita",
+            "subject": "IPAS",
+            "grade": 4,
+            "author": "Rina Kartika, S.Pd.",
+            "school": "SD Negeri Harapan Bangsa",
+            "topic": "Gaya dan pengaruhnya terhadap benda",
+            "media_id": "plm-f7a107fd-9b6b-4989-a5ba-1596b4d704b2"
+        },
+        {
+            "file": "mengenal-pecahan.pluto",
+            "title": "Mengenal Pecahan",
+            "subject": "Matematika",
+            "grade": 4,
+            "author": "Rina Kartika, S.Pd.",
+            "school": "SD Negeri Harapan Bangsa",
+            "topic": "Pecahan sebagai bagian dari keseluruhan",
+            "media_id": "plm-00d694de-9152-4692-aca2-56eedc0aba86"
+        },
+        {
+            "file": "makna-sila-sila-pancasila.pluto",
+            "title": "Makna Sila-Sila Pancasila",
+            "subject": "Pendidikan Pancasila",
+            "grade": 4,
+            "author": "Fitri Handayani, S.Pd.",
+            "school": "SD Muhammadiyah Cendekia",
+            "topic": "Lambang dan makna sila-sila Pancasila",
+            "media_id": "plm-7ba62f07-a228-47ff-ac70-aa8741173b12"
+        },
+        {
+            "file": "menentukan-ide-pokok-paragraf.pluto",
+            "title": "Menentukan Ide Pokok Paragraf",
+            "subject": "Bahasa Indonesia",
+            "grade": 5,
+            "author": "Michael Tandi, S.Pd.",
+            "school": "SD Negeri Tunas Nusantara",
+            "topic": "Ide pokok dan kalimat utama paragraf",
+            "media_id": "plm-754465b1-1078-445d-a88c-16926b7e7d36"
+        },
+        {
+            "file": "keragaman-budaya-indonesia.pluto",
+            "title": "Keragaman Budaya Indonesia",
+            "subject": "IPAS",
+            "grade": 5,
+            "author": "Yusuf Rahman, S.Pd.",
+            "school": "SD Negeri Tunas Nusantara",
+            "topic": "IPS: keragaman budaya daerah di Indonesia",
+            "media_id": "plm-7547ce0f-d683-4cfa-ab47-0c071d30d0a0"
+        },
+        {
+            "file": "luas-persegi-panjang-dan-segitiga.pluto",
+            "title": "Luas Persegi Panjang dan Segitiga",
+            "subject": "Matematika",
+            "grade": 5,
+            "author": "Ahmad Fauzi, S.Pd.",
+            "school": "SD Negeri Harapan Bangsa",
+            "topic": "Menghitung luas persegi panjang dan segitiga",
+            "media_id": "plm-20223ec1-bf12-451e-a8a1-eaa48c3add95"
+        },
+        {
+            "file": "permainan-tradisional-nusantara.pluto",
+            "title": "Permainan Tradisional Nusantara",
+            "subject": "Muatan Lokal",
+            "grade": 5,
+            "author": "Dimas Anggara, S.Pd.",
+            "school": "SD Muhammadiyah Cendekia",
+            "topic": "Mengenal dan melestarikan permainan tradisional",
+            "media_id": "plm-ab44a7a1-aad8-4acf-aa56-2c9d71c0c969"
+        },
+        {
+            "file": "my-daily-activities.pluto",
+            "title": "My Daily Activities",
+            "subject": "Bahasa Inggris",
+            "grade": 6,
+            "author": "Maya Sari, S.Pd.",
+            "school": "SD Muhammadiyah Cendekia",
+            "topic": "Menceritakan kegiatan sehari-hari dengan simple present tense",
+            "media_id": "plm-f3f074c8-6e45-4865-a6e2-97cbe44c745a"
+        },
+        {
+            "file": "sistem-tata-surya.pluto",
+            "title": "Sistem Tata Surya",
+            "subject": "IPAS",
+            "grade": 6,
+            "author": "Dimas Anggara, S.Pd.",
+            "school": "SD Muhammadiyah Cendekia",
+            "topic": "IPA: anggota tata surya, rotasi, dan revolusi Bumi",
+            "media_id": "plm-7763d3c3-c3d2-42ff-a2cc-2ca5cdf81857"
+        },
+        {
+            "file": "rangkaian-listrik-sederhana.pluto",
+            "title": "Rangkaian Listrik Sederhana",
+            "subject": "IPAS",
+            "grade": 6,
+            "author": "Siti Rahmawati, S.Pd.",
+            "school": "SD Negeri Harapan Bangsa",
+            "topic": "Rangkaian seri dan paralel",
+            "media_id": "plm-e349f9ee-06bb-4bea-a6f5-4c91cdbf2fc7"
+        },
+        {
+            "file": "lingkaran-keliling-dan-luas.pluto",
+            "title": "Lingkaran: Keliling dan Luas",
+            "subject": "Matematika",
+            "grade": 6,
+            "author": "Yusuf Rahman, S.Pd.",
+            "school": "SD Negeri Tunas Nusantara",
+            "topic": "Unsur, keliling, dan luas lingkaran",
+            "media_id": "plm-18023049-0d1f-4b62-a521-07c1468a3d58"
+        }
+    ]
+}
