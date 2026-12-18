@@ -1,0 +1,232 @@
+{
+  "_Findings-B8B94dnm.js": {
+    "file": "assets/Findings-B8B94dnm.js",
+    "name": "Findings",
+    "imports": [
+      "_renderer-BkJJ9f-V.js",
+      "_PageView-B717Xl-v.js",
+      "_assets-C_hCVZS7.js"
+    ]
+  },
+  "_PageView-B717Xl-v.js": {
+    "file": "assets/PageView-B717Xl-v.js",
+    "name": "PageView",
+    "imports": [
+      "_renderer-BkJJ9f-V.js",
+      "_util-CiZft1NG.js"
+    ]
+  },
+  "_PlayerShell-0ICGZQSm.js": {
+    "file": "assets/PlayerShell-0ICGZQSm.js",
+    "name": "PlayerShell",
+    "imports": [
+      "_renderer-BkJJ9f-V.js",
+      "_PageView-B717Xl-v.js"
+    ]
+  },
+  "_assets-C_hCVZS7.js": {
+    "file": "assets/assets-C_hCVZS7.js",
+    "name": "assets",
+    "imports": [
+      "_renderer-BkJJ9f-V.js",
+      "resources/ts/studio.ts"
+    ]
+  },
+  "_renderer-BkJJ9f-V.js": {
+    "file": "assets/renderer-BkJJ9f-V.js",
+    "name": "renderer",
+    "css": [
+      "assets/renderer-LPWNFOxV.css"
+    ]
+  },
+  "_renderer-LPWNFOxV.css": {
+    "file": "assets/renderer-LPWNFOxV.css",
+    "src": "_renderer-LPWNFOxV.css"
+  },
+  "_util-CiZft1NG.js": {
+    "file": "assets/util-CiZft1NG.js",
+    "name": "util"
+  },
+  "resources/css/site.css": {
+    "file": "assets/site-CJ0O9Yhw.css",
+    "name": "site",
+    "names": [
+      "site.css"
+    ],
+    "src": "resources/css/site.css",
+    "isEntry": true
+  },
+  "resources/ts/player.ts": {
+    "file": "assets/player-DMt_bhnI.js",
+    "name": "player",
+    "src": "resources/ts/player.ts",
+    "isEntry": true,
+    "imports": [
+      "_renderer-BkJJ9f-V.js",
+      "_PlayerShell-0ICGZQSm.js",
+      "_util-CiZft1NG.js"
+    ],
+    "css": [
+      "assets/player-keA2b3P8.css"
+    ]
+  },
+  "resources/ts/studio.ts": {
+    "file": "assets/studio-DIxEU72d.js",
+    "name": "studio",
+    "src": "resources/ts/studio.ts",
+    "isEntry": true,
+    "imports": [
+      "_renderer-BkJJ9f-V.js"
+    ],
+    "dynamicImports": [
+      "resources/ts/studio/views/Home.vue",
+      "resources/ts/studio/views/NewProject.vue",
+      "resources/ts/studio/views/ProjectView.vue",
+      "resources/ts/studio/editor/Editor.vue",
+      "resources/ts/studio/views/VersionPreview.vue",
+      "resources/ts/studio/views/Reviews.vue",
+      "resources/ts/studio/views/Curation.vue",
+      "resources/ts/studio/views/Schools.vue",
+      "resources/ts/studio/views/SchoolMembers.vue",
+      "resources/ts/studio/views/AdminUsers.vue",
+      "resources/ts/studio/views/Guide.vue",
+      "resources/ts/studio/views/Profile.vue"
+    ],
+    "css": [
+      "assets/studio-Cg1m39Yd.css"
+    ]
+  },
+  "resources/ts/studio/editor/Editor.vue": {
+    "file": "assets/Editor-DFeIJ1_5.js",
+    "name": "Editor",
+    "src": "resources/ts/studio/editor/Editor.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_renderer-BkJJ9f-V.js",
+      "resources/ts/studio.ts",
+      "_util-CiZft1NG.js",
+      "_PageView-B717Xl-v.js",
+      "_Findings-B8B94dnm.js",
+      "_assets-C_hCVZS7.js",
+      "_PlayerShell-0ICGZQSm.js"
+    ]
+  },
+  "resources/ts/studio/views/AdminUsers.vue": {
+    "file": "assets/AdminUsers-CZIgDQMG.js",
+    "name": "AdminUsers",
+    "src": "resources/ts/studio/views/AdminUsers.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_renderer-BkJJ9f-V.js",
+      "resources/ts/studio.ts",
+      "_util-CiZft1NG.js"
+    ]
+  },
+  "resources/ts/studio/views/Curation.vue": {
+    "file": "assets/Curation-yHunQtJ8.js",
+    "name": "Curation",
+    "src": "resources/ts/studio/views/Curation.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_renderer-BkJJ9f-V.js",
+      "resources/ts/studio.ts",
+      "_util-CiZft1NG.js"
+    ]
+  },
+  "resources/ts/studio/views/Guide.vue": {
+    "file": "assets/Guide-CNw9sQPT.js",
+    "name": "Guide",
+    "src": "resources/ts/studio/views/Guide.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_renderer-BkJJ9f-V.js"
+    ]
+  },
+  "resources/ts/studio/views/Home.vue": {
+    "file": "assets/Home-BdDG5KKY.js",
+    "name": "Home",
+    "src": "resources/ts/studio/views/Home.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_renderer-BkJJ9f-V.js",
+      "resources/ts/studio.ts",
+      "_util-CiZft1NG.js"
+    ]
+  },
+  "resources/ts/studio/views/NewProject.vue": {
+    "file": "assets/NewProject-DovEPbO5.js",
+    "name": "NewProject",
+    "src": "resources/ts/studio/views/NewProject.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_renderer-BkJJ9f-V.js",
+      "resources/ts/studio.ts"
+    ]
+  },
+  "resources/ts/studio/views/Profile.vue": {
+    "file": "assets/Profile-BcH834ii.js",
+    "name": "Profile",
+    "src": "resources/ts/studio/views/Profile.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_renderer-BkJJ9f-V.js",
+      "resources/ts/studio.ts"
+    ]
+  },
+  "resources/ts/studio/views/ProjectView.vue": {
+    "file": "assets/ProjectView-BzPP5GzR.js",
+    "name": "ProjectView",
+    "src": "resources/ts/studio/views/ProjectView.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_renderer-BkJJ9f-V.js",
+      "resources/ts/studio.ts",
+      "_Findings-B8B94dnm.js",
+      "_util-CiZft1NG.js"
+    ]
+  },
+  "resources/ts/studio/views/Reviews.vue": {
+    "file": "assets/Reviews-DEnjQSdg.js",
+    "name": "Reviews",
+    "src": "resources/ts/studio/views/Reviews.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_renderer-BkJJ9f-V.js",
+      "resources/ts/studio.ts",
+      "_util-CiZft1NG.js"
+    ]
+  },
+  "resources/ts/studio/views/SchoolMembers.vue": {
+    "file": "assets/SchoolMembers-pVijbTU8.js",
+    "name": "SchoolMembers",
+    "src": "resources/ts/studio/views/SchoolMembers.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_renderer-BkJJ9f-V.js",
+      "resources/ts/studio.ts",
+      "_util-CiZft1NG.js"
+    ]
+  },
+  "resources/ts/studio/views/Schools.vue": {
+    "file": "assets/Schools-CvSWXTe8.js",
+    "name": "Schools",
+    "src": "resources/ts/studio/views/Schools.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_renderer-BkJJ9f-V.js",
+      "resources/ts/studio.ts"
+    ]
+  },
+  "resources/ts/studio/views/VersionPreview.vue": {
+    "file": "assets/VersionPreview-DpTD1yzT.js",
+    "name": "VersionPreview",
+    "src": "resources/ts/studio/views/VersionPreview.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_renderer-BkJJ9f-V.js",
+      "resources/ts/studio.ts",
+      "_PlayerShell-0ICGZQSm.js",
+      "_assets-C_hCVZS7.js"
+    ]
+  }
+}
